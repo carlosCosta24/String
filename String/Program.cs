@@ -31,7 +31,7 @@ namespace String
 
             Console.WriteLine($"The last index of the letter s: {S.LastIndexOf("s")}");
 
-            string S1 = "Carlos, Ricardo, Karla";
+            string S1 = "Carlos,Ricardo,Karla";
 
             string[] Family = S1.Split(',');
 
@@ -47,7 +47,13 @@ namespace String
 
             Console.WriteLine(S3.TrimStart());  
 
-            Console.WriteLine(S3.TrimEnd());    
+            Console.WriteLine(S3.TrimEnd());
+
+            // string interpolation
+
+            string FullFamily = $"Mr.{Family[0]} , Mr.{Family[1]}, and Mrs.{Family[2]}";
+
+            Console.WriteLine(FullFamily);  
 
 
             Console.ReadKey();  
